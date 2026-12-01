@@ -1,0 +1,15 @@
+SOC Security Report
+Total Invalid logs: 0
+Ip Address Statistics:
+ALERT: Suspicious IP detected: 192.168.1.77 with 5 failed attempts
+ALERT: Suspicious IP detected: 192.168.1.88 with 9 failed attempts
+BRUTE FORCE DETECTED: 192.168.1.77
+BRUTE FORCE DETECTED: 192.168.1.99
+BRUTE FORCE DETECTED: 192.168.1.88
+192.168.1.77: 5 attempts
+192.168.1.99: 3 attempts
+192.168.1.88: 9 attempts
+testuser: 11 failed logins
+ALERT: Suspicious login activity for testuser
+admin: 6 failed logins
+ALERT: Suspicious login activity for admin

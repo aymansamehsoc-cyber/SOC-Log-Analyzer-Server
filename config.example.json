@@ -1,0 +1,7 @@
+{
+    "log_path": "login_logs.txt",
+    "threshold": 5,
+    "cooldown_seconds": 60,
+    "bot_token": "YOUR_BOT_TOKEN",
+    "chat_id": "YOUR_CHAT_ID"
+}
